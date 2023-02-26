@@ -1,7 +1,5 @@
 channel templates/custom-playback-channel-master/components/MainScene.brs
 
-@@ -0,0 +1,66 @@
-' ********** Copyright 2016 Roku Corp.  All Rights Reserved. **********
 
 'Main Scene Initialization with menu and video.
 sub init()
